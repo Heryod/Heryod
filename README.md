@@ -2,7 +2,8 @@
 ![Profile view](https://komarev.com/ghpvc/?username=heryod&style=flat-square&abbreviated=true&base=2000&color=1572b6)
 
 # 👨🏻‍💻 About Me:
-🧑‍💼   I’m currently working on **[neural-dynasty](https://github.com/Heryod/neuro-dynasty)**<br>
+🎓   I’m currently studying **Information Technology** at **Lodz University of Technology**<br>
+🧑‍💼   I’m currently working on **[astral-mind](https://github.com/Heryod/astral-mind)**<br>
 📥   You can contact me at **contact@heryod.works**<br>
 📖   I’m currently learning **PyTorch**<br>
 📌   Fun fact **I use arch btw**<br>
@@ -51,7 +52,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heryod/heryod/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heryod/heryod/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/heryod/heryod/output/github-snake.svg"" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/heryod/heryod/output/github-snake.svg" />
 </picture>
 
 ---
